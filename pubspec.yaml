@@ -1,0 +1,34 @@
+name: tictactoe_game
+description: "A Flutter Tic-Tac-Toe game using a native C engine."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The key dependencies for C Interop
+  ffi: ^2.1.2
+  path: ^1.9.0
+  lottie: ^3.1.2  # Add this for the cool loading animation
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+      - assets/loading.json
+  # If you plan to add custom sound effects or images later, 
+  # uncomment the assets section below.
+  # assets:
+  #   - assets/images/loading.json
